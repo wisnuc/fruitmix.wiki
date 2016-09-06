@@ -19,6 +19,7 @@
   ```
     let drives = [
       {
+        // one owner & empty writelist & empty readlist
         label: 'Alice home',
         fixedOwner: true,
         URI: 'fruitmix',
@@ -29,6 +30,7 @@
         cache: true
       },
       {
+        // one owner & empty writelist & one user in readlist
         label: 'Bob home',
         fixedOwner: true,
         URI: 'fruitmix',
@@ -39,6 +41,7 @@
         cache: true
       },
       {
+        // one owner & empty writelist & two users in readlist
         label: 'Charlie home',
         fixedOwner: true,
         URI: 'fruitmix',
@@ -49,6 +52,7 @@
         cache: true
       },
       {
+        // one owner & one user in writelist & empty readlist
         label: 'David home',
         fixedOwner: true,
         URI: 'fruitmix',
@@ -59,6 +63,7 @@
         cache: true
       },
       {
+        // one owner & one user in writelist & one user in readlist
         label: 'Emily home',
         fixedOwner: true,
         URI: 'fruitmix',
@@ -69,6 +74,7 @@
         cache: true
       },
       {
+        // one owner & one user in writelist & two users in readlist
         label: 'Frank home',
         fixedOwner: true,
         URI: 'fruitmix',
@@ -79,6 +85,7 @@
         cache: true
       },
       {
+        // one owner & two users in writelist & empty readlist
         label: 'George home',
         fixedOwner: true,
         URI: 'fruitmix',
@@ -89,6 +96,7 @@
         cache: true
       },
       {
+        // one owner & two users in writelist & one user in readlist
         label: 'Henry home',
         fixedOwner: true,
         URI: 'fruitmix',
@@ -99,6 +107,7 @@
         cache: true
       },
       {
+        // one owner & two users in writelist & two users in readlist
         label: 'Ian home',
         fixedOwner: true,
         URI: 'fruitmix',
@@ -109,6 +118,7 @@
         cache: true
       },
       {
+        // empty label
         label: '',
         fixedOwner: true,
         URI: 'fruitmix',
@@ -119,6 +129,7 @@
         cache: true
       },
       {
+        // messy label
         label: '@$%$$34445#$^#23',
         fixedOwner: true,
         URI: 'fruitmix',
